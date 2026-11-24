@@ -2,7 +2,7 @@
 
 ## Measurement Routine
 ### Morning
-1. **Muller Good Morning Checklist** (on Google Drive, Login: cicisolab, ingenO19)
+1. **Muller Good Morning Checklist**
 2. **Switch to sample (port 5)**
 3. Open log book (Google Sheet in Drive)
 4. Stop Allan Variance logging
